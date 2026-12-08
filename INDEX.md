@@ -1,9 +1,14 @@
 # Digest History Index
 
-- [12-02](digests/2026-12-02.md) — 336 scanned, 5 passed, top: Diff4Diff: Differential Activation Quantization fo
-- [12-01](digests/2026-12-01.md) — 423 scanned, 8 passed, top: SealKV: Accurate Low-Bit KV Compression for Faster
-- [11-30](digests/2026-11-30.md) — 159 scanned, 5 passed, top: A Shared Future-Attention Direction in Key Space f
-- [11-29](digests/2026-11-29.md) — 200 scanned, 5 passed, top: NestMSQ: Nested Multi-State Quantization for Fast 
+- [12-07](digests/2026-12-07.md) — 261 scanned, 4 passed, top: Bitnet.cpp: Efficient Edge Inference for Ternary L
+- [12-06](digests/2026-12-06.md) — 175 scanned, 3 passed, top: Fine-Tuned or Just Prompted? Pitfalls in Evaluatin
+- [12-05](digests/2026-12-05.md) — 161 scanned, 3 passed, top: LLMGD: Compressing LLMs with Layerwise Geodesic Di
+- [12-04](digests/2026-12-04.md) — 387 scanned, 3 passed, top: Run Exact, Rest Compressed: Slot-Efficient Recurre
+- [12-03](digests/2026-12-03.md) — 428 scanned, 3 passed, top: KEEP: Dynamic Expert Sparsification for Mixture-of
+- [12-02](digests/2026-12-02.md) — 382 scanned, 4 passed, top: Diff4Diff: Differential Activation Quantization fo
+- [12-01](digests/2026-12-01.md) — 426 scanned, 8 passed, top: SealKV: Accurate Low-Bit KV Compression for Faster
+- [11-30](digests/2026-11-30.md) — 474 scanned, 8 passed, top: Native Compressed Attention: Trainable Attention w
+- [11-29](digests/2026-11-29.md) — 206 scanned, 4 passed, top: NestMSQ: Nested Multi-State Quantization for Fast 
 - [11-28](digests/2026-11-28.md) — 210 scanned, 4 passed, top: ZenMargin: Margin-Refined Two-Limb FP4 Attention f
 - [11-27](digests/2026-11-27.md) — 421 scanned, 12 passed, top: GatePrune: Data-free Pruning of Self-attention Lay
 - [11-26](digests/2026-11-26.md) — 325 scanned, 7 passed, top: A Masked Future Is Not a Hidden Future: Keeping MX
